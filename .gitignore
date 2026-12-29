@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tsconfig.tsbuildinfo
+.secrets/
+*.log
+local-engine/.venv/
+local-engine/__pycache__/
+local-engine/weights/
+local-engine/*.pth
+local-engine/*.onnx
